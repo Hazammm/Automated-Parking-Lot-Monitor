@@ -1,0 +1,10 @@
+opencv-python
+pandas
+numpy
+scikit-learn
+streamlit
+google-generativeai
+torch
+torchvision
+requests
+pillow
