@@ -1,4 +1,4 @@
-# 🚗 AI-Powered Smart Parking Monitor & Assistant
+#  AI-Powered Smart Parking Monitor & Assistant
 
 This is an end-to-end AI/ML application that combines **Computer Vision (OpenCV)**, **Deep Learning (PyTorch)**, **Data Analytics (NumPy & Pandas)**, **Predictive Machine Learning (Scikit-Learn)**, and a **RAG Chatbot (Gemini API)** to manage and query a parking lot's operations.
 
