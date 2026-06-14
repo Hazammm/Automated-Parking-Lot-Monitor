@@ -70,11 +70,3 @@ This will automatically open the dashboard in your web browser.
 
 ---
 
-## Using Custom Islamabad/Faisal Mosque Flyover Video
-
-If you want to use the famous drone footage of Faisal Avenue / Faisal Mosque flyover:
-1. Search YouTube for: `"Islamabad Faisal Avenue drone view"` or `"Faisal Mosque flyover traffic drone"`.
-2. Copy the video link and use a utility like `yt-dlp` or an online video downloader to save the video as an `.mp4` file.
-3. Rename the downloaded file to `parking_feed.mp4`.
-4. Copy and replace the existing file at `C:\Users\Hazam\Desktop\parking_monitor\data\parking_feed.mp4`.
-5. Open `src/app.py` and start the feed! The PyTorch vehicle detector will automatically detect cars on the road/flyover and toggle the overlays in real-time.
