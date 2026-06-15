@@ -46,7 +46,7 @@ parking_monitor/
 │   ├── rag_bot.py               # RAG chatbot using Gemini API
 │   └── app.py                   # Streamlit web app interface
 ├── requirements.txt             # Project library list
-└── README.md                    # Project documentation (this file)
+└── README.md                    # Project documentation 
 ```
 
 ---
