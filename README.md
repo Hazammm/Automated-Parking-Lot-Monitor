@@ -66,7 +66,6 @@ streamlit run src/app.py
 ```
 This will automatically open the dashboard in your web browser.
 
-*Note: On first launch, the script will automatically create a mock 7-day historical dataset and train the ML predictor model so that the charts show data immediately.*
 
 ---
 
