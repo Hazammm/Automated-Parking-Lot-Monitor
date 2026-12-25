@@ -1,8 +1,6 @@
 #  AI-Powered Smart Parking Monitor & Assistant
 
-This is an end-to-end AI/ML application that combines **Computer Vision (OpenCV)**, **Deep Learning (PyTorch)**, **Data Analytics (NumPy & Pandas)**, **Predictive Machine Learning (Scikit-Learn)**, and a **RAG Chatbot (Gemini API)** to manage and query a parking lot's operations.
-
----
+This is an end-to-end AI/ML application that combines **Computer Vision (OpenCV)**, **Deep Learning (PyTorch)**, **Data Analytics (NumPy & Pandas)**, **Predictive Machine Learning (Scikit-Learn)**, and a **RAG Chatbot** to manage and query a parking lot's operations.
 
 ## Features
 
@@ -27,7 +25,7 @@ This is an end-to-end AI/ML application that combines **Computer Vision (OpenCV)
    - Indexes a text knowledge base (`docs/parking_rules.txt`) containing rates, EV charging coordinates, and security rules.
    - Injects real-time database stats (number of open slots, EV slot status) so the assistant answers questions with live data!
 
----
+
 
 ## Project Structure
 
@@ -49,7 +47,7 @@ parking_monitor/
 └── README.md                    # Project documentation 
 ```
 
----
+
 
 ## Quick Setup & Run Instructions
 
@@ -66,6 +64,4 @@ streamlit run src/app.py
 ```
 This will automatically open the dashboard in your web browser.
 
-
----
 
